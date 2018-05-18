@@ -6,12 +6,16 @@ The controller handles incoming requests, interpreting the mouse and keyboard in
 * showAll - An event to fire on load. Will get all items and display them in the todo-list
 * showActive - Renders all active tasks
 * showCompleted - Renders all completed tasks
+
 ### Model:
  The model manages the behavior and data of the application domain, responds to requests for information about its state (usually from the view), and responds to instructions to change state (usually from the controller). In our app this includes such functions as:
-*read - Finds and returns a model in storage. If no query is given it'll simply return everything. If you pass in a string or number it'll look that up as the ID of the model to find. Lastly, you can pass it an object to match against.
-*create - creates a new todo model.
+* read - Finds and returns a model in storage. If no query is given it'll simply return everything. If you pass in a string or number it'll look that up as the ID of the model to find. Lastly, you can pass it an object to match against.
+* create - creates a new todo model.
+
 ### View:
-The view manages the display of information.
+The view manages the display of information. View that abstracts away the browser's DOM completely. It has two simple entry points:
+* bind(eventName, handler) - Takes a todo application event and registers the handler
+* render(command, parameterObject) - Renders the given command with the options
 
 ## Dependencies: 
 ### Node modules:
