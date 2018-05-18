@@ -11,6 +11,8 @@ The controller handles incoming requests, interpreting the mouse and keyboard in
  The model manages the behavior and data of the application domain, responds to requests for information about its state (usually from the view), and responds to instructions to change state (usually from the controller). In our app this includes such functions as:
 * read - Finds and returns a model in storage. If no query is given it'll simply return everything. If you pass in a string or number it'll look that up as the ID of the model to find. Lastly, you can pass it an object to match against.
 * create - creates a new todo model.
+* remove - Removes a model from storage
+* getCount - Returns a count of all todos
 
 ### View:
 The view manages the display of information. View that abstracts away the browser's DOM completely. It has two simple entry points:
