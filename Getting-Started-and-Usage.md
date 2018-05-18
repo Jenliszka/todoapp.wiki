@@ -1,5 +1,3 @@
-Welcome to the todoapp wiki!
-
 ## TodoApp is super easy to set up and use!
 
 * Open index.html in browser
