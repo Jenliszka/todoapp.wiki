@@ -8,7 +8,7 @@ https://github.com/Jenliszka/todoapp/blob/master/jasminetestsscreenshot.png
 
 ***
 
-describe('element complete toggle', function () {
+        describe('element complete toggle', function () {
 		it('should update the model', function () {
 			var todo = {id: 21, title: 'my todo', completed: false};
 			setUpModel([todo]);
