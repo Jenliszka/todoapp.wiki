@@ -4,7 +4,7 @@
 A performance analysis and comparison was requested for a competitor site, Todolistme.net.
 According to Google Web Developer Tools, Todolistme.net has a page load speed of 18.1 seconds and there were between 82 and 120 HTTP requests. Our app (Todo-list-app) has a current page load speed of 1.68 seconds and 13 HTTP requests.
 
-The factors most significantly affecting page performance for Todolistme.net are listed below. These factors should be taken into account and rectified for our app.
+The factors most significantly affecting page performance for Todolistme.net are listed below.
 
 ## Opportunities to speed up application:
 * Preload key requests. Prioritizing resources with <link rel=”preload”> to prioritize fetching late-discovered resources sooner. 
